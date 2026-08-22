@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucasjanoca.github.io/Seu-Momento/sitemap.xml
